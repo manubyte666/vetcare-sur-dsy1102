@@ -1,0 +1,14 @@
+C:\sistema-gestion\src\main\java\cl\duoc\model\ConsultaMedica.java
+C:\sistema-gestion\src\main\java\cl\duoc\dao\AtencionDAO.java
+C:\sistema-gestion\src\main\java\cl\duoc\model\Facturable.java
+C:\sistema-gestion\src\main\java\cl\duoc\model\ValidacionNegocioException.java
+C:\sistema-gestion\src\main\java\cl\duoc\controller\FormularioController.java
+C:\sistema-gestion\src\main\java\cl\duoc\dao\ConexionBD.java
+C:\sistema-gestion\src\main\java\cl\duoc\model\AtencionVeterinaria.java
+C:\sistema-gestion\src\main\java\cl\duoc\model\PeluqueriaCanina.java
+C:\sistema-gestion\src\main\java\cl\duoc\model\EstadoAtencion.java
+C:\sistema-gestion\src\main\java\cl\duoc\model\Propietario.java
+C:\sistema-gestion\src\main\java\cl\duoc\controller\PrincipalController.java
+C:\sistema-gestion\src\main\java\cl\duoc\App.java
+C:\sistema-gestion\src\main\java\cl\duoc\repository\AtencionRepository.java
+C:\sistema-gestion\src\main\java\cl\duoc\dao\AtencionDAOImpl.java

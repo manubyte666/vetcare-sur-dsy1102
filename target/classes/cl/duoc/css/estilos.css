@@ -1,0 +1,105 @@
+.root-pane {
+    -fx-background-color: #f4f7f6;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+.header-box {
+    -fx-background-color: #0f4c5c;
+}
+
+.titulo-principal {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo {
+    -fx-text-fill: #cde4ea;
+    -fx-font-size: 13px;
+}
+
+.header-box .label {
+    -fx-text-fill: #ffffff;
+}
+
+.footer-box {
+    -fx-background-color: #e9f0ef;
+    -fx-border-color: #cfdcd9;
+    -fx-border-width: 1 0 0 0;
+}
+
+.form-container {
+    -fx-background-color: #ffffff;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+.titulo-formulario {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f4c5c;
+}
+
+.seccion-titulo {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c6e7f;
+}
+
+.panel-especifico {
+    -fx-background-color: #f1f8f7;
+    -fx-padding: 12;
+    -fx-background-radius: 6;
+    -fx-border-color: #cbe0dd;
+    -fx-border-radius: 6;
+}
+
+.btn-primario {
+    -fx-background-color: #1b8a7a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 16;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.btn-primario:hover {
+    -fx-background-color: #146c5f;
+}
+
+.btn-secundario {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #0f4c5c;
+    -fx-border-color: #0f4c5c;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 7 14;
+    -fx-cursor: hand;
+}
+
+.btn-secundario:hover {
+    -fx-background-color: #e6f2f4;
+}
+
+.btn-peligro {
+    -fx-background-color: #c93b3b;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 14;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.btn-peligro:hover {
+    -fx-background-color: #a32c2c;
+}
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d5e0de;
+}
+
+.table-view .column-header {
+    -fx-background-color: #e2eceb;
+    -fx-font-weight: bold;
+}
